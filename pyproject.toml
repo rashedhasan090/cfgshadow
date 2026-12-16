@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfgshadow"
+version = "0.1.0"
+description = "Find Python tool settings that are silently ignored (pytest, mypy, coverage, flake8, isort, ruff, black)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+
+[project.scripts]
+cfgshadow = "cfgshadow:main"
+
+[tool.setuptools]
+py-modules = ["cfgshadow"]
